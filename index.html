@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta name="description" content="Reportaje de NdTijuana Sobre Manteca Lopez buscado oor autoridades en tijuana" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://github.com/DonPhony/" />
+	<meta property="og:title" content="AUTORIDADES BUSCAN A MANTECA LOPEZ EN TIJUANA" />
+	<meta property="og:description" content="Las autoridades en Tijuana emiten orden de captura para GERARDO N. Alias Manteca Lopez." />
+	<meta property="og:image" content="https://i.postimg.cc/9M6chvMz/In-Shot-20261203-230817126.jpg" />
+	<!-- Twitter / X
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="Título para X / Twitter" />
+	<meta name="twitter:description" content="Descripción para X / Twitter." />
+	<meta name="twitter:image" content="https://tusitio.com" /-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Informante de Diamante | Tijuana</title>
+    <style>
+        /* VARIABLES DE DISEÑO */
+        :root {
+            --primary: #0a192f; /* Azul Medianoche de prestigio */
+            --accent: #00b4d8;  /* Azul Diamante */
+            --text-dark: #1a1a1a;
+            --text-light: #f8f9fa;
+            --bg-light: #f0f2f5;
+            --white: #ffffff;
+            --warning-color: #fff3cd;
+            --warning-text: #856404;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* RESET Y BASES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', serif; /* Tipografía de periódico */
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* HEADER Y PRESENTACIÓN */
+        header {
+            background: linear-gradient(rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.85)), 
+                        url('https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 6px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            font-weight: 900;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            font-family: 'Arial', sans-serif;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        /* NAVEGACIÓN */
+        nav {
+            background-color: var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            box-shadow: var(--shadow);
+        }
+
+        nav a {
+            color: var(--white);
+            padding: 18px 25px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 0.85rem;
+            font-family: 'Arial', sans-serif;
+            transition: 0.3s;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+        }
+        .ubi {
+        	text-align: center;
+        	font-size: .7rem;
+        	
+        }
+
+        nav a:hover, nav a.active {
+            background-color: rgba(0, 180, 216, 0.2);
+            border-bottom: 3px solid var(--accent);
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .page-section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ADVERTENCIA */
+        .disclaimer {
+            background-color: var(--warning-color);
+            color: var(--warning-text);
+            padding: 12px;
+            text-align: center;
+            font-size: 0.9rem;
+            border-radius: 4px;
+            margin-bottom: 30px;
+            border: 1px solid #ffeeba;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* ESTILO ARTÍCULO TENDENCIAS (EL PRINCIPAL) */
+        .main-article {
+            background: var(--white);
+            padding: 50px;
+            border-radius: 2px;
+            box-shadow: var(--shadow);
+        }
+
+        .main-article h2 {
+            font-size: 2.8rem;
+            color: var(--primary);
+            line-height: 1.1;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .meta-info {
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+            font-size: 0.85rem;
+            color: #777;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .news-image-container {
+            text-align: center;
+            margin: 40px 0;
+            position: relative;
+        }
+
+        .blurred-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            filter: blur(2px); /* Efecto de desenfoque solicitado */
+            border-radius: 4px;
+            border: 1px solid #ddd;
+        }
+
+        .image-legend {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(200, 0, 0, 0.85);
+            color: white;
+            padding: 10px 25px;
+            font-weight: bold;
+            font-size: 1.4rem;
+            font-family: 'Arial', sans-serif;
+            border-radius: 2px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .article-body {
+            font-size: 1.2rem;
+            color: #2c3e50;
+            text-align: justify;
+        }
+
+        .article-body p {
+            margin-bottom: 25px;
+        }
+
+        .highlight-box {
+            background-color: #f8f9fa;
+            border-left: 5px solid var(--primary);
+            padding: 25px;
+            margin: 35px 0;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        /* OTRAS PESTAÑAS (CLIMA, DEPORTES, FINANZAS) */
+        .sub-article {
+            background: var(--white);
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            box-shadow: var(--shadow);
+        }
+
+        .sub-article img {
+            width: 220px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .sub-article h3 {
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        /* REDES SOCIALES */
+        .social-follow {
+            text-align: center;
+            padding: 50px 0;
+            border-top: 1px solid #ccc;
+            margin-top: 50px;
+        }
+
+        .social-follow h4 {
+            font-family: 'Arial', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+            border: 2px solid var(--primary);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-family: 'Arial', sans-serif;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.85rem;
+            color: #888;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            nav { flex-wrap: wrap; }
+            nav a { padding: 12px 15px; font-size: 0.7rem; }
+            .main-article { padding: 25px; }
+            .main-article h2 { font-size: 1.8rem; }
+            .sub-article { flex-direction: column; text-align: center; }
+            .sub-article img { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>El Informante de Diamante</h1>
+        <p>Periodismo de alto impacto en la región de Tijuana</p>
+    </header>
+
+    <nav>
+        <a onclick="showTab('tendencias')" id="tab-tendencias" class="active">Tendencias</a>
+        <a onclick="showTab('clima')" id="tab-clima">Clima</a>
+        <a onclick="showTab('deportes')" id="tab-deportes">Deportes</a>
+        <a onclick="showTab('finanzas')" id="tab-finanzas">Finanzas</a>
+    </nav>
+
+    <div class="container">
+        <section id="tendencias" class="page-section active">
+            <article class="main-article">
+                <div class="meta-info">
+                    EXCLUSIVA | TIJUANA, BAJA CALIFORNIA | ACTUALIZADO HACE 5 MINUTOS
+                </div>
+                <h2>Cacería Humana en Tijuana: Buscan a Gerardo Jacobo N., el polémico "Manteca López"</h2>
+                
+                <div class="news-image-container">
+                    <!-- Imagen de referencia con Blur extremo estilo sospechoso -->
+                    <img src="https://i.postimg.cc/9M6chvMz/In-Shot-20261203-230817126.jpg?auto=format&fit=crop&w=800&q=80" class="blurred-image" alt="Sospechoso">
+                    <div class="image-legend">SI LO VES, ¡DENÚNCIALO!</div>
+                </div>
+
+                <div class="article-body">
+                    <p><strong>TIJUANA, B.C.</strong> — Las autoridades y la ciudadanía en Tijuana se encuentran en alerta máxima tras la difusión de la identidad de un hombre buscado por delitos muy graves de acoso sexual y hostigamiento en diversas modalidades. Se trata de <strong>Gerardo Jacobo N.</strong>, conocido en los círculos de investigación como el <strong>"Manteca López"</strong>, presunto responsable de una serie de actos de acoso que han conmocionado a la región.</p>
+
+                    <p>Según fuentes cercanas al caso, el sujeto es originario del estado de Puebla y cuenta actualmente con un historial de <strong>23 denuncias formales</strong>. Las víctimas, un grupo de 23 mujeres, han señalado al "Manteca López" por un patrón recurrente de acoso sexual y hostigamiento constante, lo que ha llevado a las autoridades a intensificar la búsqueda en el área metropolitana de Tijuana.</p>
+
+                    <div class="highlight-box">
+                        "Su modus operandi es puramente digital; utiliza las redes sociales para acercarse a sus víctimas, para luego proceder al chantaje utilizando información privada de la que se hace con facilidad."
+                    </div>
+
+                    <p>Las investigaciones preliminares revelan que el sujeto utiliza información privilegiada para coaccionar a las víctimas, llegando al punto de compartir datos sensibles con terceros, incluyendo servicios sexuales económicos, con el fin de humillar y mantener el control de sus víctimas.</p>
+                    
+                    <p>Reportes de testigos indican que el sospechoso ha sido visto frecuentemente merodeando la zona de la <strong>Playa Malecón</strong> y en las inmediaciones de los <strong>baños del Faro</strong>. A pesar de los esfuerzos locales, se ha señalado que el sujeto contaba con la protección de una figura de gran influencia en el estado de Puebla, lo que habría generado actos de corrupción y sobornos para retrasar su procesamiento judicial.</p>
+
+                    <p>Sin embargo, las fuentes aseguran que dicha protección ha perdido fuerza. Las autoridades locales han hecho un llamado urgente a la comunidad de Tijuana para que informen sobre el paradero de Gerardo Jacobo N., con el objetivo de presentarlo ante el juez que decidirá finalmente su sentencia por los delitos de acoso y hostigamiento.</p>
+                </div>
+
+                <div class="social-follow">
+                	<h4>Lee esta nota completa en <a href="https://www.facebook.com/NdTijuana">FACEBOOK</a></h4>
+                    <h4>Síguenos en nuestras redes</h4>
+                    <div class="social-links">
+                        <a href="#https://www.facebook.com/NdTijuana">FACEBOOK</a>
+                        <a href="#">X (TWITTER)</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECCIÓN: CLIMA -->
+        <section id="clima" class="page-section">
+            <article class="sub-article">
+                <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=400&q=80" alt="Clima">
+                <div>
+                    <h3>Clima en Tijuana</h3>
+                    <p>Se esperan temperaturas moderadas en la zona costera con bancos de niebla matutinos. Ideal para caminar el malecón, pero lleve un abrigo ligero.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECCIÓN: DEPORTES -->
+        <section id="deportes" class="page-section">
+            <article class="sub-article">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=400&q=80" alt="Deportes">
+                <div>
+                    <h3>Fiebre de los Xolos</h3>
+                    <p>La afición tijuanense se prepara para el próximo encuentro de local. Se espera un lleno total en el Estadio Caliente para apoyar al equipo regional.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECCIÓN: FINANZAS -->
+        <section id="finanzas" class="page-section">
+            <article class="sub-article">
+                <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=400&q=80" alt="Finanzas">
+                <div>
+                    <h3>Economía Fronteriza</h3>
+                    <p>El movimiento comercial en la frontera de Tijuana muestra un crecimiento del 5% este mes, impulsado por elsector de la manufactura y la logística internacional.</p>
+                </div>
+            </article>
+        </section>
+
+    </div>
+    <h4 style="color: black; font-bold margin: 10px 10px; text-align:center;">
+    Reportaje de: Rodrigo Gomez cadena Sol de Mexico s.a. de c.v.</h4>
+    <p class="ubi">contactame: rodrigomedelesruiz@gmail.com</p><br>
+    <p class="ubi">C.P. 22214, Circuito loma dorada, Fracc. Loma Dorada, Tijuana, B.C. Mexico.</p><br>
+    <p class="ubi">Contactanos: +52 664 970 2897</p>
+    <footer>
+        &copy; 2026 El Informante de Diamante | Tijuana, Baja California, México.
+    </footer>
+
+    <script>
+        // Función para cambiar entre pestañas de forma fluida
+        function showTab(tabId) {
+            // Ocultar todas las secciones
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Quitar el estado 'active' de todos los enlaces de navegación
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // Mostrar la sección seleccionada
+            const selectedSection = document.getElementById(tabId);
+            if (selectedSection) {
+                selectedSection.classList.add('active');
+            }
+
+            // Activar el enlace correspondiente
+            const activeLink = document.getElementById('tab-' + tabId);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+
+            // Desplazar al inicio para una mejor experiencia
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
